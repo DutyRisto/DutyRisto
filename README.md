@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm DutyRisto 👋</h1>
+<h1 align="center">Hi, I'm Ariste YOUGBARE 👋</h1>
 
 <p align="center">
   <strong>Engineering Student • Data & AI • Full-Stack Developer • IoT Builder</strong>
